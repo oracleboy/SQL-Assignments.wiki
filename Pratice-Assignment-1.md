@@ -23,3 +23,28 @@ Ans
 
 <img width="460" height="326" alt="image" src="https://github.com/user-attachments/assets/21e3f78b-da7f-40e7-9de3-f23bf1d0d76d" />
 
+
+Q5.
+Ans
+
+<img width="505" height="323" alt="image" src="https://github.com/user-attachments/assets/633e4417-7ac0-427f-8386-df51c2a93ca8" />
+
+
+Q6.
+Ans
+
+<img width="609" height="326" alt="image" src="https://github.com/user-attachments/assets/49182c0b-dc17-41bf-a1ad-892fd73b4c0d" />
+
+
+Q7.
+Ans
+
+<img width="314" height="227" alt="image" src="https://github.com/user-attachments/assets/b55c6261-56af-4eac-ade1-43006e051850" />
+
+
+Q8.
+Ans
+
+<img width="492" height="328" alt="image" src="https://github.com/user-attachments/assets/53dbbce7-fd32-4a86-87ab-8fa0ecb76c1b" />
+
+
