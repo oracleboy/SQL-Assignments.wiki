@@ -48,3 +48,12 @@ Ans
 <img width="492" height="328" alt="image" src="https://github.com/user-attachments/assets/53dbbce7-fd32-4a86-87ab-8fa0ecb76c1b" />
 
 
+## Section B
+
+
+Q1.
+Ans
+
+<img width="475" height="270" alt="image" src="https://github.com/user-attachments/assets/5846699e-92ad-454f-a861-5c753d07a5ff" />
+
+
