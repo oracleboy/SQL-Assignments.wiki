@@ -51,9 +51,38 @@ Ans
 ## Section B
 
 
-Q1.
+Q9.
 Ans
 
 <img width="475" height="270" alt="image" src="https://github.com/user-attachments/assets/5846699e-92ad-454f-a861-5c753d07a5ff" />
+
+
+Q10.
+Ans
+
+<img width="481" height="270" alt="image" src="https://github.com/user-attachments/assets/27bc4ff6-1a16-4b9c-9a1e-b75957e79752" />
+
+
+Q11.
+
+Ans
+
+<img width="588" height="419" alt="image" src="https://github.com/user-attachments/assets/c508071b-6a40-4fba-8a56-c45772e7108a" />
+
+
+Q12.
+
+Ans
+
+<img width="557" height="329" alt="image" src="https://github.com/user-attachments/assets/298b5b60-d09b-4a91-8752-3191788b6a6a" />
+
+
+Q13.
+
+Ans
+
+<img width="635" height="191" alt="image" src="https://github.com/user-attachments/assets/de23ef3a-d540-4d2a-9a7c-44306ad9f1ec" />
+
+
 
 
