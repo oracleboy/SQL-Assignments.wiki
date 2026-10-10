@@ -84,5 +84,52 @@ Ans
 <img width="635" height="191" alt="image" src="https://github.com/user-attachments/assets/de23ef3a-d540-4d2a-9a7c-44306ad9f1ec" />
 
 
+Q14.
+
+Ans
+
+<img width="600" height="488" alt="image" src="https://github.com/user-attachments/assets/039fb1ec-889b-4185-8e45-fa4959401cfe" />
+
+
+Q15. 
+
+Ans
+
+<img width="395" height="179" alt="image" src="https://github.com/user-attachments/assets/9988c454-3854-4ba1-bf41-725cdde138ce" />
+
+
+Q16.
+
+Ans
+
+<img width="407" height="206" alt="image" src="https://github.com/user-attachments/assets/b26bf5c2-967f-4b89-a877-7942460eead5" />
+
+
+Q17.
+
+Ans
+
+<img width="540" height="446" alt="image" src="https://github.com/user-attachments/assets/a713f354-0bfc-4241-b84f-f5696cce7361" />
+
+
+Q18.
+
+Ans
+
+<img width="532" height="326" alt="image" src="https://github.com/user-attachments/assets/f7d0a1a9-1f84-4c27-a553-bf9ebc401264" />
+
+
+## Section C
+
+
+
+
+
+
+
+
+
+
+
 
 
