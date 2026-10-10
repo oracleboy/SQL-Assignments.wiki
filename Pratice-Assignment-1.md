@@ -122,6 +122,46 @@ Ans
 ## Section C
 
 
+Q19.
+
+Ans
+
+<img width="402" height="326" alt="image" src="https://github.com/user-attachments/assets/a5711f27-7b34-4dfb-ad07-18c4154ee630" />
+
+
+Q20.
+
+Ans
+
+<img width="477" height="324" alt="image" src="https://github.com/user-attachments/assets/1feee75a-3e3c-49d2-bcfe-98473290fa4d" />
+
+
+Q21.
+
+Ans
+
+<img width="597" height="330" alt="image" src="https://github.com/user-attachments/assets/7cd81947-089f-4e10-9f61-5867e0021e16" />
+
+
+Q22.
+
+Ans
+
+<img width="576" height="329" alt="image" src="https://github.com/user-attachments/assets/556e8d53-cf44-42f3-8a1e-21c195b304eb" />
+
+
+Q23.
+
+Ans
+
+<img width="677" height="326" alt="image" src="https://github.com/user-attachments/assets/06cb2bc7-74bc-40cc-bc08-d5199c918c2e" />
+
+
+
+
+
+
+
 
 
 
