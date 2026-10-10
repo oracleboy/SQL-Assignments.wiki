@@ -157,6 +157,87 @@ Ans
 <img width="677" height="326" alt="image" src="https://github.com/user-attachments/assets/06cb2bc7-74bc-40cc-bc08-d5199c918c2e" />
 
 
+## Section D
+
+
+Q24.
+
+Ans
+
+<img width="322" height="326" alt="image" src="https://github.com/user-attachments/assets/54d054b5-8585-46b4-8a61-4084294b8cbc" />
+
+
+Q25.
+
+Ans
+
+<img width="398" height="335" alt="image" src="https://github.com/user-attachments/assets/023af9a3-b1ee-4db7-a320-6c006c6a32a8" />
+
+
+Q26.
+
+Ans
+
+<img width="448" height="333" alt="image" src="https://github.com/user-attachments/assets/d0375e6c-42bf-44a6-892c-2840e28d1c8c" />
+
+
+Q27.
+
+Ans
+
+<img width="533" height="331" alt="image" src="https://github.com/user-attachments/assets/9aea8aee-3d78-48b4-b854-6ed7c99bb205" />
+
+
+Q28.
+
+Ans.
+
+<img width="461" height="325" alt="image" src="https://github.com/user-attachments/assets/66ed6451-35d7-4417-9883-e82cd28ae536" />
+
+
+Q29.
+
+Ans
+
+<img width="599" height="331" alt="image" src="https://github.com/user-attachments/assets/e942f030-595d-4461-abef-aca3d8f065ea" />
+
+
+Q30.
+
+Ans
+
+<img width="594" height="324" alt="image" src="https://github.com/user-attachments/assets/6042ded3-11b1-451b-8ddd-ac431deb8142" />
+
+
+## Section E
+
+
+Q31.
+
+Ans
+
+<img width="367" height="322" alt="image" src="https://github.com/user-attachments/assets/1534d813-cf67-4d6d-90db-cbcc9887778e" />
+
+
+Q32.
+
+Ans
+
+<img width="550" height="325" alt="image" src="https://github.com/user-attachments/assets/b45822a1-9666-4025-aa39-71d589904fee" />
+
+
+Q33.
+
+Ans
+
+<img width="623" height="325" alt="image" src="https://github.com/user-attachments/assets/9f5a2090-fe14-4a14-ab8f-3e9e0aa1d8fc" />
+
+
+
+
+
+
+
 
 
 
