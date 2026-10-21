@@ -268,6 +268,9 @@ Ans
 <img width="344" height="74" alt="image" src="https://github.com/user-attachments/assets/b6acfc31-6c29-42b0-969c-5601bfd84145" />
 
 
+## Section F
+
+
 Q39.
 
 Ans
@@ -292,6 +295,47 @@ Ans
 Q42.
 
 Ans
+
+<img width="640" height="60" alt="image" src="https://github.com/user-attachments/assets/a9451334-2895-4127-a7d2-7ca3502b8e74" />
+
+
+Q43.
+
+Ans
+
+
+## Section G
+
+
+Q44.
+
+Ans
+
+<img width="488" height="272" alt="image" src="https://github.com/user-attachments/assets/154bb6e0-ce6a-4808-863a-a6441b324db8" />
+
+
+Q45.
+
+Ans
+
+<img width="479" height="266" alt="image" src="https://github.com/user-attachments/assets/5def618d-24c9-49e8-97d1-369cb3506bf2" />
+
+
+Q46.
+
+Ans
+
+<img width="461" height="323" alt="image" src="https://github.com/user-attachments/assets/0fc27c3c-70ba-4093-aa5d-ef55fa0b040f" />
+
+
+## Section H
+
+
+Q47.
+
+Ans
+
+
 
 
 
